@@ -18,7 +18,7 @@ Homebridge plugin that learns your appliances from a Shelly whole-house energy m
 
 - This plugin reads one Shelly energy meter on your whole house (a Shelly EM, Pro EM, 3EM or Gen1 EM) and works out what is using power. The plugin:
   - learns your appliances from the power steps that repeat, and counts each one's runs and energy per day and per hour
-  - shows each appliance in Apple Home as a **Matter outlet with live watts and energy**, plus an **Other** outlet for the rest
+  - shows each appliance in Apple Home as a **Matter outlet with live watts and energy**, plus an **Other appliances** outlet for the rest
   - reads Shelly plugs, relays and meters, and Matter plugs, for exact figures, and can find your Shellys on the network
   - keeps a **live connection** to Gen2 and newer Shellys, so each switch and change in watts arrives the moment it happens
   - learns each appliance's cycles (Eco, Quick…) and shows the time left in a run

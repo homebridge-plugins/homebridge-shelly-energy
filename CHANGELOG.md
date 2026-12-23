@@ -7,6 +7,7 @@ All notable changes to `@homebridge-plugins/homebridge-shelly-energy` will be do
 ### Changed
 
 - chore(deps): dependency updates
+- docs: use the name other appliances for the last outlet
 
 ## v1.1.0 (2026-11-22)
 

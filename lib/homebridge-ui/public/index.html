@@ -121,19 +121,23 @@
       <div class="psec"><div class="ph">Your roof</div>
         <div class="pr"><label class="l" for="spFacing">Faces</label><div class="pc"><select class="form-control pwide" id="spFacing"><option value="">Best for your town</option><option value="N">North</option><option value="NE">North-east</option><option value="E">East</option><option value="SE">South-east</option><option value="S">South</option><option value="SW">South-west</option><option value="W">West</option><option value="NW">North-west</option></select></div></div>
         <div class="pr"><label class="l" for="spTilt">Slope</label><div class="pc"><select class="form-control pwide" id="spTilt"><option value="5">Flat</option><option value="15">Gentle</option><option value="25">Usual</option><option value="40">Steep</option></select></div></div>
+        <div class="pr" id="spKwRow" style="display:none"><label class="l" for="spKw">Panels here</label><div class="pc"><input class="form-control pnum" id="spKw" type="number" min="0.1" max="100" step="0.01"><span class="muted">kW</span></div></div>
+        <div id="spRoofs"></div>
+        <div class="pr"><span class="l"></span><div class="pc"><button class="btn btn-link btn-sm" id="spAddRoof" style="padding-left:0">+ Add another roof with panels</button></div></div>
       </div>
       <div class="psec"><div class="ph">Power sent back</div>
         <div class="pr"><label class="l" for="spNet">How it counts</label><div class="pc"><select class="form-control pwide" id="spNet"><option value="">You're paid for it</option><option value="1">It's taken off what you buy (net metering)</option></select></div></div>
         <div class="pr"><label class="l" for="spSell">Buy-back rate</label><div class="pc"><input class="form-control pnum" id="spSell" type="number" min="0" step="0.001"><span class="muted">per kWh sent back</span></div></div>
       </div>
       <div class="psec"><div class="ph">A quote, if you have one</div>
-        <div class="pr"><label class="l" for="spSize">Size</label><div class="pc"><input class="form-control pnum" id="spSize" type="number" min="0.5" max="100" step="0.1"><span class="muted">kW of panels</span></div></div>
-        <div class="pr"><label class="l" for="spPrice">Price</label><div class="pc"><input class="form-control pnum" id="spPrice" type="number" min="0" step="1"><span class="muted">for everything, tax included</span></div></div>
+        <div class="pr"><label class="l" for="spSize">Size</label><div class="pc"><input class="form-control pnum" id="spSize" type="number" min="0.5" max="100" step="0.01"><span class="muted" id="spSizeNote">kW of panels</span></div></div>
+        <div class="pr"><label class="l" for="spPrice">Price</label><div class="pc"><input class="form-control pnum" id="spPrice" type="number" min="0" step="1"><span class="muted">without the battery, tax included</span></div></div>
         <div class="pr"><label class="l" for="spRebate">Rebate</label><div class="pc"><input class="form-control pnum" id="spRebate" type="number" min="0" step="1"><span class="muted">if it isn't taken off the price already</span></div></div>
       </div>
       <div class="psec"><div class="ph">A battery, if you're thinking of one</div>
         <div class="pr"><label class="l" for="spBat">Size</label><div class="pc"><input class="form-control pnum" id="spBat" type="number" min="1" max="200" step="0.1"><span class="muted">kWh</span></div></div>
         <div class="pr"><label class="l" for="spBatPrice">Price</label><div class="pc"><input class="form-control pnum" id="spBatPrice" type="number" min="0" step="1"><span class="muted">for the battery alone, after any rebate</span></div></div>
+        <div class="pr"><label class="l" for="spBoth">One price for both</label><div class="pc"><input class="form-control pnum" id="spBoth" type="number" min="0" step="1"><span class="muted">panels and battery, tax included, if the quote doesn't split it</span></div></div>
       </div>
       <div class="gap" style="margin-top:.7rem"><button class="btn btn-primary btn-sm" id="spGo">Work it out</button><button class="btn btn-link btn-sm" id="spOff" style="display:none">Turn this off</button><span class="unsaved-note">Not saved yet</span><span id="spMsg" class="muted"></span></div>
       <div id="spOut"></div>

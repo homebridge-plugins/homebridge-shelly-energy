@@ -287,7 +287,7 @@ body.dark-mode .he .form-control { background-color: #333; color: #eee; border-c
 .he .spa2 { fill: var(--spself); } .he .spa3 { fill: var(--spback); } .he .spa4 { fill: var(--spbuy); }
 .he .spbatf { fill: var(--spbat); } .he .spbatk { background: var(--spbat); } .he .spn.b5 { background: #2c66b3; } .he .spb.b5 circle { fill: #2c66b3; }
 .he .spbat rect { fill: var(--spbat); } .he .spbat path { stroke: #fff; stroke-width: 3; fill: none; }
-.he #sec-set .pc #spPrice, .he #sec-set .pc #spRebate, .he #sec-set .pc #spBatPrice { width: 8rem; }
+.he #sec-set .pc #spPrice, .he #sec-set .pc #spRebate, .he #sec-set .pc #spBatPrice, .he #sec-set .pc #spBoth { width: 8rem; }
 .he .morerow { display: flex; flex-wrap: wrap; gap: .1rem .9rem; align-items: baseline; margin-top: .25rem; font-size: var(--f1); }
 .he .morerow details.more { margin: 0; } .he .morerow details.more[open] { flex: 0 0 100%; }
 .he .morerow p { margin: 0 0 .4rem; } .he #flowPick:empty { display: none; }
@@ -354,3 +354,4 @@ body:has(.he.wall) .wrap { max-width: 1400px; padding: .6rem; } .he.wall #sec-to
 @media (min-width: 700px) { .he .alertrow { grid-column: span 2; } }
 @media (max-width: 560px) { .he:not(.wall) .kpis { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .he .eappl td, .he .eappl th { padding-left: .1rem; padding-right: .1rem; } .he .eappl td.nm { padding-left: 1.75rem; } }
+@media (max-width: 560px) { .he .spsizes td.num { white-space: normal; } .he .spsizes td .muted { display: block; } }

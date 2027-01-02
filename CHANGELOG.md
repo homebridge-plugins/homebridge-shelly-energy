@@ -24,6 +24,7 @@ All notable changes to `@homebridge-plugins/homebridge-shelly-energy` will be do
 - feat: savings in money, whether solar would pay, and alerts for things left on (#18) (@Wazza151)
 - fix: don't say left on for an appliance switched off while homebridge was off (#19) (@Wazza151)
 - feat: solar sums take one price for panels and battery, and up to three roofs (#20) (@Wazza151)
+- feat: solar sums count panels and batteries, add tax, and take the inverter (#21) (@Wazza151)
 
 ## v1.1.2 (2026-12-28)
 
